@@ -50,26 +50,33 @@ The goal of this project was to understand and practice:
 ---
 
 ## 📂 Project Structure
+
+```
+
+│
 ├── src/
-│ ├── main/java/
-│ │ └── org.example/
-│ │ └── Main.java
-│ │
-│ ├── test/java/
-│ │ ├── chrometest.java
-│ │ ├── logintest.java
-│ │ ├── invalidlogin.java
-│ │ ├── emptyfieldtest.java
-│ │ ├── registertest.java
-│ │ └── locatortest.java
+│   ├── main/
+│   │   └── java/
+│   │       └── org/
+│   │           └── example/
+│   │               └── Main.java
+│   │
+│   └── test/
+│       └── java/
+│           ├── chrometest.java
+│           ├── logintest.java
+│           ├── invalidlogin.java
+│           ├── emptyfieldtest.java
+│           ├── registertest.java
+│           └── locatortest.java
 │
 ├── screenshots/
-│ └── (test execution screenshots)
+│   └── (test execution screenshots)
 │
 ├── Demoqatestcase.xlsx
 ├── pom.xml
 └── README.md
-
+```
 ---
 
 ## 🛠️ Technologies Used
